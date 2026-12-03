@@ -1,16 +1,6 @@
 {
   "quotes": [
     {
-      "quote": "When you must, you can.",
-      "author": "Rabbi Steve Leder",
-      "selected_on": "2026-11-03T04:21:50.466907Z"
-    },
-    {
-      "quote": "Every little action of the common day makes or unmakes character.",
-      "author": "Oscar Wilde",
-      "selected_on": "2026-11-03T04:38:02.194684Z"
-    },
-    {
       "quote": "When what you hear and what you see don't match, trust your eyes.",
       "author": "Dale Renton",
       "selected_on": "2026-11-04T03:55:51.018181Z"
@@ -154,6 +144,11 @@
       "quote": "I will follow my instincts, be myself for good or ill, and see what will be the upshot. As long as I live, I'll hear waterfalls and birds and winds sing. I'll acquaint myself with the glaciers and wild gardens, and get as near the heart of the world as I can.",
       "author": "John Muir",
       "selected_on": "2026-12-02T19:12:42.966432Z"
+    },
+    {
+      "quote": "Your task is not to seek for love, but merely to seek and find all the barriers within yourself that you have built against it.",
+      "author": "Rumi",
+      "selected_on": "2026-12-03T22:51:37.400889Z"
     }
   ]
 }
