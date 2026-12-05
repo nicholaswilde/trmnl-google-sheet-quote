@@ -1,11 +1,6 @@
 {
   "quotes": [
     {
-      "quote": "It's the best, Jerry, the best!",
-      "author": "Bania in The Sein",
-      "selected_on": "2026-11-05T04:17:00.043084Z"
-    },
-    {
       "quote": "Give people a common enemy and you will give them a common identity. Deprive them of an enemy and you will deprive them of the crutch by which they know who they are.",
       "author": "James Alison",
       "selected_on": "2026-11-06T04:13:28.859175Z"
@@ -149,6 +144,11 @@
       "quote": "Rarely a day, rarely a minute goes by when we don’t have to decide who we really are. Evil versus good is not a question of them and us and when. It is a question of us and us and now.",
       "author": "Rabbi Steven Leder",
       "selected_on": "2026-12-04T12:04:02.676765Z"
+    },
+    {
+      "quote": "Change can either help people find a new meaning, or it can cause people to close down and turn bitter. The difference is determined by the quality of your inner life.",
+      "author": "Father Richard Rohr",
+      "selected_on": "2026-12-05T05:14:03.927510Z"
     }
   ]
 }
