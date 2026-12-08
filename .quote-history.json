@@ -1,11 +1,6 @@
 {
   "quotes": [
     {
-      "quote": "Fear is a natural reaction to moving closer to the truth.",
-      "author": "Pema Chodron",
-      "selected_on": "2026-11-08T03:24:47.168504Z"
-    },
-    {
       "quote": "All the water in the world can't sink the ship unless it gets inside.",
       "author": "Zig Ziglar",
       "selected_on": "2026-11-09T03:42:23.488319Z"
@@ -149,6 +144,11 @@
       "quote": "Every little action of the common day makes or unmakes character.",
       "author": "Oscar Wilde",
       "selected_on": "2026-12-07T05:13:57.467650Z"
+    },
+    {
+      "quote": "There are no dead ends. Everything can be transmuted, and everything can be used. Everything.",
+      "author": "Father Richard Rohr",
+      "selected_on": "2026-12-08T09:01:45.300528Z"
     }
   ]
 }
