@@ -1,11 +1,6 @@
 {
   "quotes": [
     {
-      "quote": "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
-      "author": "Richard Feynman",
-      "selected_on": "2026-11-10T05:14:55.283952Z"
-    },
-    {
       "quote": "It’s amazing how often a second try works.",
       "author": "Kevin Kelly",
       "selected_on": "2026-11-11T03:47:11.314063Z"
@@ -149,6 +144,11 @@
       "quote": "Apart from love, anything you need more and more of is not working.",
       "author": "Jiddu Krishnamurti",
       "selected_on": "2026-12-09T08:35:57.802206Z"
+    },
+    {
+      "quote": "Let all that you do be done in love.",
+      "author": "1 Corinthians 16:14",
+      "selected_on": "2026-12-10T12:04:38.574298Z"
     }
   ]
 }
