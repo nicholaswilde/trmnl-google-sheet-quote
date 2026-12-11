@@ -1,11 +1,6 @@
 {
   "quotes": [
     {
-      "quote": "It’s amazing how often a second try works.",
-      "author": "Kevin Kelly",
-      "selected_on": "2026-11-11T03:47:11.314063Z"
-    },
-    {
       "quote": "As we express our gratitude, we must never forget that the highest appreciation is not to utter words, but to live by them.",
       "author": "JFK",
       "selected_on": "2026-11-12T04:55:48.904984Z"
@@ -149,6 +144,11 @@
       "quote": "Let all that you do be done in love.",
       "author": "1 Corinthians 16:14",
       "selected_on": "2026-12-10T12:04:38.574298Z"
+    },
+    {
+      "quote": "Real change, enduring change, happens one step at a time.",
+      "author": "Ruth Bader Ginsburg",
+      "selected_on": "2026-12-11T12:50:11.618267Z"
     }
   ]
 }
