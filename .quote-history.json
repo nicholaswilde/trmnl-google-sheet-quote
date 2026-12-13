@@ -1,11 +1,6 @@
 {
   "quotes": [
     {
-      "quote": "To every man is given the key to the gates of heaven. The same key opens the gates of hell.",
-      "author": "Richard Feynman",
-      "selected_on": "2026-11-13T04:07:52.575532Z"
-    },
-    {
       "quote": "I must see God in the other; I must access God in myself; and I must experience God in a new way that is larger than an \"enforcer\".",
       "author": "Fater Richard Rohr",
       "selected_on": "2026-11-14T04:04:33.829672Z"
@@ -149,6 +144,11 @@
       "quote": "Caring seemed more important to me than brilliance, and far more rare.",
       "author": "Rabbi Steve Leder",
       "selected_on": "2026-12-12T12:59:10.710926Z"
+    },
+    {
+      "quote": "When we are no longer able to change a situation, we are challenged to change ourselves.",
+      "author": "Viktor Frankl",
+      "selected_on": "2026-12-13T10:49:53.404962Z"
     }
   ]
 }
