@@ -1,11 +1,6 @@
 {
   "quotes": [
     {
-      "quote": "The privilege of a lifetime is to become who you truly are.",
-      "author": "Carl Jung",
-      "selected_on": "2026-11-16T03:50:51.293304Z"
-    },
-    {
       "quote": "Thinking is difficult, that's why most people judge.",
       "author": "Carl Jung",
       "selected_on": "2026-11-17T05:43:51.490865Z"
@@ -149,6 +144,11 @@
       "quote": "People do not seem to realize that their opinion of the world is also a confession of their character.",
       "author": "Ralph Waldo Emerson",
       "selected_on": "2026-12-15T17:39:56.453854Z"
+    },
+    {
+      "quote": "We risk missing out on joy when we get too busy chasing down the extraordinary.",
+      "author": "Brené Brown",
+      "selected_on": "2026-12-16T10:36:15.220012Z"
     }
   ]
 }
