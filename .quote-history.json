@@ -1,11 +1,6 @@
 {
   "quotes": [
     {
-      "quote": "And you? When will you begin that long journey into yourself?",
-      "author": "Rumi",
-      "selected_on": "2026-11-19T05:03:00.979902Z"
-    },
-    {
       "quote": "I'm not here to be right, I'm here to get it right.",
       "author": "Brené Brown",
       "selected_on": "2026-11-20T04:53:58.155754Z"
@@ -154,6 +149,11 @@
       "quote": "We can judge our progress by the courage of our questions and the depth of our answers, our willingness to embrace what is true rather than what feels good.",
       "author": "Carl Sagan",
       "selected_on": "2026-12-19T03:07:14.714103Z"
+    },
+    {
+      "quote": "How much more precious is a little humanity than all the rules in the world.",
+      "author": "Jean Piaget",
+      "selected_on": "2026-12-20T02:51:27.487585Z"
     }
   ]
 }
