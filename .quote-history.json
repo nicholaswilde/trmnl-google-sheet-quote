@@ -1,11 +1,6 @@
 {
   "quotes": [
     {
-      "quote": "I'm not here to be right, I'm here to get it right.",
-      "author": "Brené Brown",
-      "selected_on": "2026-11-20T04:53:58.155754Z"
-    },
-    {
       "quote": "Silence is God’s first language.",
       "author": "Thomas Merton",
       "selected_on": "2026-11-21T04:48:46.706832Z"
@@ -154,6 +149,11 @@
       "quote": "How much more precious is a little humanity than all the rules in the world.",
       "author": "Jean Piaget",
       "selected_on": "2026-12-20T02:51:27.487585Z"
+    },
+    {
+      "quote": "Thinking is difficult, that's why most people judge.",
+      "author": "Carl Jung",
+      "selected_on": "2026-12-21T03:09:14.861030Z"
     }
   ]
 }
