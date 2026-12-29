@@ -1,16 +1,6 @@
 {
   "quotes": [
     {
-      "quote": "Give people light and they will find a way.",
-      "author": "Ella Baker",
-      "selected_on": "2026-11-28T05:32:03.547922Z"
-    },
-    {
-      "quote": "We’re tight-fisted with property and money, yet think too little of wasting time, the one thing about which we should all be the toughest misers.",
-      "author": "Seneca",
-      "selected_on": "2026-11-29T04:38:39.357526Z"
-    },
-    {
       "quote": "Everything that irritates us about others can lead us to an understanding of ourselves.",
       "author": "Carl Jung",
       "selected_on": "2026-11-30T05:09:46.898047Z"
@@ -154,6 +144,11 @@
       "quote": "Fear is a natural reaction to moving closer to the truth.",
       "author": "Pema Chodron",
       "selected_on": "2026-12-28T03:54:44.957693Z"
+    },
+    {
+      "quote": "If I follow a thread deeper into causality, there will be less and less reason for hatred, more and more reason for love, for forgiveness, for understanding.",
+      "author": "Matthew Brensilver",
+      "selected_on": "2026-12-29T05:17:49.972838Z"
     }
   ]
 }
